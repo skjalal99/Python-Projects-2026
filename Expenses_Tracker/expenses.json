@@ -1,0 +1,12 @@
+[
+    {
+        "name": "food",
+        "amount": 25.0,
+        "category": "food"
+    },
+    {
+        "name": "play",
+        "amount": 33.0,
+        "category": "sports"
+    }
+]
